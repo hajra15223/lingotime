@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "699077936788",
+    "project_id": "lingualeap-34855",
+    "storage_bucket": "lingualeap-34855.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699077936788:android:79b0c23571e349d840d681",
+        "android_client_info": {
+          "package_name": "com.example.lingotime"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "699077936788-hinbuq2qhk1apvgfjo9l1h3p3hviqs94.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lingotime",
+            "certificate_hash": "d0e97b7b62556452b4741bfc3cdd63c0b0bf5d37"
+          }
+        },
+        {
+          "client_id": "699077936788-3tipeo3fd6m43jm10ncfrm8n4ruldsc3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv0-y9VfzEKLKPXFXGa5YfsrfJbsgVyuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "699077936788-3tipeo3fd6m43jm10ncfrm8n4ruldsc3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "699077936788-ulu40v95369avdfg4f40gul33hhrnhqk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lingotime"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699077936788:android:a5147f0365a9534540d681",
+        "android_client_info": {
+          "package_name": "com.hajra.lingualeap.lingualeap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "699077936788-3tipeo3fd6m43jm10ncfrm8n4ruldsc3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBv0-y9VfzEKLKPXFXGa5YfsrfJbsgVyuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "699077936788-3tipeo3fd6m43jm10ncfrm8n4ruldsc3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "699077936788-ulu40v95369avdfg4f40gul33hhrnhqk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lingotime"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
